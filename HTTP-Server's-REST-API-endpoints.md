@@ -2,6 +2,8 @@
 |------------|-----------------------------------------------------------------|------------------------------------------------------------------------------|
 | **GET**    | /tool                                                           | Gets all the available integrated tools.                                     |
 | **GET**    | /tool/:name                                                     | Gets all the details about an integrated tool.                               |
+| **DELETE** | /tool/:name                                                     | Deletes an integrated tool.                               |
+| **PUT**    | /tool/:name                                                     | Updates an integrated tool.                               |
 | **POST**   | /tool/                                                          | Integrates a new tool.                                                       |
 | **GET**    | /workflow                                                       | Gets all workflows for a specific user.                                      |
 | **GET**    | /workflow/:name                                                 | Gets all workflow's details.                                                 |
